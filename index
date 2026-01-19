@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <title>Rospo</title>
+</head>
+<body>
+
+    <h1>Rospo comune</h1>
+
+    <a href="https://it.wikipedia.org/wiki/Bufo_bufo" target="_blank">
+        <img 
+            src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Bufo_bufo_male.jpg"
+            alt="Rospo comune"
+            width="400"
+        >
+    </a>
+
+    <p>Clicca sull'immagine per visitare la pagina Wikipedia del rospo comune.</p>
+
+</body>
+</html>
